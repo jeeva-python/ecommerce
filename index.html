@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Store Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <h1>🛒 E-Commerce Product Dashboard</h1>
+    </header>
+
+   
+    <section class="controls">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Product..."
+        >
+
+        <select id="category">
+
+            <option value="all">All Categories</option>
+
+            <option value="men's clothing">
+                Men's Clothing
+            </option>
+
+            <option value="women's clothing">
+                Women's Clothing
+            </option>
+
+            <option value="electronics">
+                Electronics
+            </option>
+
+            <option value="jewelery">
+                Jewelry
+            </option>
+
+        </select>
+
+    </section>
+
+
+    <section id="statistics">
+
+        <h2>Product Statistics</h2>
+
+        <p>Total Products :
+            <span id="totalProducts">0</span>
+        </p>
+
+        <p>Average Price :
+            <span id="averagePrice">$0</span>
+        </p>
+
+        <p>Highest Price Product :
+            <span id="highestProduct">-</span>
+        </p>
+
+        <p>Lowest Price Product :
+            <span id="lowestProduct">-</span>
+        </p>
+
+    </section>
+
+
+    <section id="cartSection">
+
+        <h2>
+            🛒 Cart
+            (<span id="cartCount">0</span>)
+        </h2>
+
+        <h3>
+            Total Price :
+            $<span id="cartTotal">0</span>
+        </h3>
+
+        <div id="cartItems"></div>
+
+    </section>
+
+   
+    <div id="loading"></div>
+
+    
+    <section id="products"></section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
